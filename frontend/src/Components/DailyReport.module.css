@@ -1,0 +1,97 @@
+.reportContainer {
+    margin: auto;
+    padding: 20px;
+    margin-top: 5vh;
+    background: #f8f9fa;
+    border-radius: 10px;
+    box-shadow: 0px 0px 10px rgba(0, 0, 0, 0.1);
+  }
+  
+  .title {
+    text-align: center;
+    font-size: 24px;
+    font-weight: bold;
+    margin-bottom: 20px;
+  }
+  
+  .printBtn,
+  .submitBtn {
+    width: 100%;
+    font-weight: bold;
+  }
+  
+  .printBtn {
+    background-color: rgb(1, 170, 1);
+    border: none;
+  }
+  
+  .printBtn:hover {
+    background-color: rgb(1, 130, 1);
+    border: none;
+  }
+  
+  .submitBtn {
+    margin-top: 5vh;
+  }
+  
+  .tableContainer {
+    max-height: 58vh; /* Enables scroll when more than 10 rows */
+    overflow-y: auto;
+    margin-top: 20px;
+    border: 1px solid #dee2e6;
+    border-radius: 5px;
+  }
+  
+  .customerTable {
+    width: 100%;
+    border-collapse: collapse;
+  }
+  
+  .customerTable th {
+    background: #007bff;
+    color: white;
+    text-align: center;
+  }
+  
+  .customerTable th,
+  .customerTable td {
+    padding: 8px;
+    border: 1px solid #dee2e6;
+    text-align: center;
+  }
+  
+  .customerTable td input {
+    width: 100%;
+    padding: 5px;
+    text-align: center;
+  }
+  
+  .customerTable tbody tr:nth-child(even) {
+    background: #f2f2f2;
+  }
+  
+  .customerTable tbody tr:hover {
+    background: #e9ecef;
+  }
+  
+  .customerTable button {
+    font-size: 14px;
+    padding: 5px 10px;
+  }
+  
+  button.btn-warning {
+    margin-right: 5px;
+  }
+  
+  .exportExcelBtn {
+    background-color: #28a745;
+    color: white;
+    border: none;
+  }
+  
+  .exportExcelBtn:hover {
+    background-color: #218838;
+    color: white;
+    border: none;
+  }
+  

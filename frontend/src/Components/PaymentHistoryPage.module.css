@@ -1,0 +1,33 @@
+.paymentHistory {
+  max-width: auto;
+  margin: 0 auto;
+}
+
+.table-responsive {
+  overflow-x: auto;
+}
+
+.text-end {
+  text-align: end;
+}
+
+.badge {
+  font-size: 0.9em;
+}
+
+.card {
+  margin-bottom: 20px;
+}
+
+.card-header {
+  background-color: #f8f9fa;
+  font-weight: bold;
+}
+
+.form-control:disabled {
+  background-color: #e9ecef;
+}
+
+.invalid-feedback {
+  display: block;
+}

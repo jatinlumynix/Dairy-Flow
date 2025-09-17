@@ -1,0 +1,57 @@
+.container {
+    padding: 20px;
+  }
+  
+  .card {
+    height: 100%;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .cardHeader {
+    background-color: #ffffff;
+    color: rgb(0, 0, 0);
+    font-weight: bold;
+    text-align: start;
+    padding: 12px;
+    border-radius: 10px 10px 0 0 !important;
+  }
+  
+  .cardBody {
+    padding: 10px;
+    display: flex;
+    flex-direction: column;
+    height: calc(100% - 30px);
+  }
+  
+  .chartContainer {
+    height: 250px;
+    margin-bottom: 20px;
+  }
+  
+  .stats {
+    background-color: #ffffff;
+    padding: 15px;
+    border-radius: 8px;
+    margin-top: auto;
+  }
+  
+  .stats p {
+    margin-bottom: 8px;
+    font-weight: 500;
+
+  }
+  
+  .loading, .error, .noData {
+    text-align: center;
+    padding: 20px;
+    font-size: 18px;
+  }
+  
+  .error {
+    color: #dc3545;
+  }
+  
+  .noData {
+    color: #6c757d;
+  }

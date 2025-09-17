@@ -1,0 +1,104 @@
+.container {
+  display: flex;
+  height: 100vh;
+  background: url('../assets/loginimg.jpg') no-repeat center center fixed;
+  background-size: cover;
+}
+
+.leftPanel {
+  flex: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.logo {
+  width: 300px;
+  height: auto;
+  opacity: 0.8;
+}
+
+.rightPanel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  padding: 20px;
+  text-align: center;
+  color: rgb(171, 92, 14);
+}
+
+.form {
+  width: 80%;
+  max-width: 350px;
+}
+
+.form input {
+  margin-bottom: 20px;
+  padding: 15px;
+  width: 100%;
+  border-radius: 5px;
+  border: none;
+  box-shadow: 1px 2px 5px rgba(0, 0, 0, 0.2);
+}
+
+.loginButton {
+  background-color: #dd5d26;
+  border: none;
+  width: 100%;
+  margin-top: 20px;
+  padding: 10px;
+  border-radius: 5px;
+  cursor: pointer;
+}
+.loginButton:hover{
+  background-color: #db7347;
+}
+
+.forgotPassword {
+  margin-top: 10px;
+  font-size: 14px;
+  cursor: pointer;
+  opacity: 0.7;
+}
+/* Add these styles to your existing CSS */
+
+.modal-header {
+  background-color: #dd5d26;
+  color: white;
+}
+
+.modal-body {
+  padding: 20px;
+}
+
+.modal-body p {
+  margin-bottom: 15px;
+}
+
+.modal-body button {
+  width: 100%;
+  padding: 10px;
+  background-color: #dd5d26;
+  border: none;
+}
+
+.modal-body button:hover {
+  background-color: #db7347;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .container {
+    flex-direction: column;
+  }
+  .leftPanel {
+    display: none;
+  }
+  .rightPanel {
+    width: 100%;
+    padding: 20px;
+  }
+}

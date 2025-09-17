@@ -1,0 +1,80 @@
+.inventoryContainer {
+  max-width: 100%;
+  margin: auto;
+  padding: 20px;
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+}
+
+.header {
+  border-bottom: 1px solid #ddd;
+  margin-bottom: 20px;
+}
+
+.title {
+  color: #333;
+  font-weight: bold;
+}
+
+.dateInput {
+  width: 100%;
+  padding: 10px;
+  border-radius: 5px;
+  border: 1px solid #ccc;
+}
+
+.section {
+  margin-bottom: 20px;
+  padding: 15px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  background: #f9f9f9;
+  box-shadow: 5px 7px 10px rgba(0, 0, 0, 0.1);
+}
+
+.section h4 {
+  margin-bottom: 15px;
+  color: #555;
+  font-weight: bold;
+}
+
+.form-control {
+  border-radius: 5px;
+  border: 1px solid #ccc;
+  transition: border-color 0.3s;
+}
+
+.form-control:focus {
+  border-color: #d38146;
+  box-shadow: 0 0 0 0.2rem rgba(211, 129, 70, 0.25);
+}
+
+.btn {
+  transition: all 0.3s;
+}
+
+.btn:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2);
+}
+
+/* Responsive styles */
+@media (max-width: 768px) {
+  .section {
+    padding: 10px;
+  }
+  
+  .section h4 {
+    font-size: 18px;
+  }
+  
+  .form-control {
+    padding: 8px;
+  }
+  
+  .btn {
+    padding: 10px;
+    font-size: 14px;
+  }
+}

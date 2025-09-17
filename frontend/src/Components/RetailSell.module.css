@@ -1,0 +1,86 @@
+/* RetailSell.module.css */
+.container{
+    margin: 10px 10px;
+}
+.title{
+    text-align:start;
+}
+.retailSellForm {
+    max-width: 500px;
+    margin: auto;
+    padding: 20px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .formGroup {
+    margin-bottom: 15px;
+    max-width: 350px;
+    padding: 15px;
+  }
+  
+  label {
+    font-weight: bold;
+    margin-bottom: 5px;
+  }
+  
+  .inputField {
+    max-width:150px ;
+    padding: 14px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-shadow: inset 0 1px 3px rgba(0, 0, 0, 0.1);
+  }
+  
+  .checkboxContainer {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    margin-bottom: 10px;
+  }
+  
+  .quantityPrice {
+    display: flex;
+    gap: 10px;
+    align-items: center;
+  }
+  
+  .totalContainer {
+    font-size: 20px;
+    font-weight: bold;
+    text-align: right;
+    margin-top: 10px;
+  }
+  
+  .paymentDropdown {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+  }
+  
+  .submitBtn {
+    width: 50%;
+    padding: 10px;
+    background-color: #007bff;
+    color: white;
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 16px;
+  }
+  
+  .submitBtn:hover {
+    background-color: #0056b3;
+  }
+  @media (max-width: 768px) {
+    .container {
+  margin:5px 5px ;
+    }
+    .retailSellForm{
+        padding: 2px 2px;
+    }
+   
+  }
+  
+  

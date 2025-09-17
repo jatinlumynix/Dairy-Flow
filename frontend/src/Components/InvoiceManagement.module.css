@@ -1,0 +1,62 @@
+.container {
+    padding: 20px;
+  }
+  
+  .header {
+    margin-bottom: 20px;
+    color: #2c3e50;
+  }
+  
+  .searchForm {
+    background-color: #f8f9fa;
+    padding: 20px;
+    border-radius: 5px;
+    margin-bottom: 20px;
+  }
+  
+  .searchButtons {
+    display: flex;
+    align-items: flex-end;
+  }
+  
+  .tableContainer {
+    background-color: white;
+    border-radius: 5px;
+    padding: 20px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+  }
+  
+  .loadingContainer {
+    display: flex;
+    justify-content: center;
+    padding: 50px;
+  }
+  
+  .invoiceDetails {
+    padding: 10px;
+  }
+  
+  .invoiceHeader {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid #eee;
+  }
+  
+  .paginationContainer {
+    display: flex;
+    justify-content: center;
+    margin-top: 20px;
+  }
+  
+  /* Responsive adjustments */
+  @media (max-width: 768px) {
+    .searchForm .row > div {
+      margin-bottom: 15px;
+    }
+    
+    .searchButtons {
+      justify-content: flex-start;
+    }
+  }
