@@ -79,10 +79,10 @@ td:nth-child(2) {
 }
 
 th {
-  background-color: #e4b899 !important;
+  background-color: #617b9a !important;
   white-space: nowrap;
   font-weight: 600;
-  color: #333;
+  color: #ffffff !important;
 }
 
 tr:hover {

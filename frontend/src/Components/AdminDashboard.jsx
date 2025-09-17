@@ -114,8 +114,8 @@ export default function AdminDashboard() {
             <Switch
               onChange={handleToggleChange}
               checked={isExpanded}
-              offColor="#d38146"
-              onColor="#d38146"
+              offColor="#3a4d6b"
+              onColor="#3a4d6b"
               uncheckedIcon={false}
               checkedIcon={false}
               height={20}
@@ -320,7 +320,7 @@ export default function AdminDashboard() {
                   />
                   <span className={styles.adminName}>{admin.name}</span>
                 </div>
-                <p onClick={Logout} className="ms-2 text-dark my-auto">
+                <p onClick={Logout} className="ms-2 text-white my-auto">
                   Logout &#8594;
                 </p>
               </>

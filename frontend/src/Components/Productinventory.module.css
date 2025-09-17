@@ -46,7 +46,7 @@
 }
 
 .form-control:focus {
-  border-color: #d38146;
+  border-color: #3a4d6b;
   box-shadow: 0 0 0 0.2rem rgba(211, 129, 70, 0.25);
 }
 

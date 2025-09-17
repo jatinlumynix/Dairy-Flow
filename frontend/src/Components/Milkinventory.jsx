@@ -198,7 +198,7 @@ const Milkinventory = () => {
             className="d-flex justify-content-center justify-content-lg-end"
           >
             <Button
-              style={{ backgroundColor: "#d38146" }}
+              style={{ backgroundColor: "#3a4d6b" }}
               type="submit"
               className="my-2 p-3 border border-0 fw-bold hovered shadow-lg"
               disabled={loading}

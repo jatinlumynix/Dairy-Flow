@@ -29,13 +29,13 @@
     font-weight: bold;
     outline: none !important;
     border: none;
-    color: black;
-    background: #d38146;
+    color: white;
+    background: #3a4d6b;
     border-radius: 5px;
     transition: background 0.3s ease-in-out;
   }
   
   .addButton:hover {
-    background: #d38148;
+    background: 617b9a;
   }
   
