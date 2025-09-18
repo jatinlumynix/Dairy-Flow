@@ -159,7 +159,7 @@ const productUnits = {
     let yPos = margin;
 
     doc.setFontSize(18);
-    doc.text("Gaukunj Dairy Farm - Sales Report", pageWidth / 2, yPos, {
+    doc.text("Dairy Flow Dairy Farm - Sales Report", pageWidth / 2, yPos, {
       align: "center",
     });
     yPos += lineHeight;
@@ -497,7 +497,7 @@ const productUnits = {
 
     const logo = document.createElement("img");
     logo.src = logog;
-    logo.alt = "Gaukunj Logo";
+    logo.alt = "Dairy Flow Logo";
     logo.style.height = "10vh";
     logo.style.width = "auto";
     logoContainer.appendChild(logo);
@@ -507,7 +507,7 @@ const productUnits = {
     titleContainer.style.textAlign = "right";
 
     const title = document.createElement("h1");
-    title.textContent = "Gaukunj Dairy Farm";
+    title.textContent = "Dairy Flow Dairy Farm";
     title.style.margin = "0";
     title.style.fontSize = "24px";
     title.style.fontWeight = "bold";
@@ -859,12 +859,12 @@ const productUnits = {
 
     const addressFooter = document.createElement("p");
     addressFooter.textContent =
-      "Gaukunj Dairy Farm, B/h Motera gam, Motera, Sabarmati, Ahmedabad, 380005 Gujarat.";
+      "Dairy Flow Dairy Farm, B/h Motera gam, Motera, Sabarmati, Ahmedabad, 380005 Gujarat.";
     addressFooter.style.margin = "2px 0";
     addressFooter.style.fontSize = "12px";
 
     const contact = document.createElement("p");
-    contact.textContent = "+919081411182 | gaukunj@gmail.com | www.gaukunj.in";
+    contact.textContent = "+919081411182 | dairyflow@gmail.com | www.dairyflow.in";
     contact.style.margin = "2px 0";
     contact.style.fontSize = "12px";
 
@@ -877,7 +877,7 @@ const productUnits = {
     signature.style.marginTop = "30px";
 
     const signText = document.createElement("p");
-    signText.textContent = "For, Gaukunj Dairy Farm";
+    signText.textContent = "For, Dairy Flow Dairy Farm";
     signText.style.margin = "0";
     signText.style.fontWeight = "bold";
 

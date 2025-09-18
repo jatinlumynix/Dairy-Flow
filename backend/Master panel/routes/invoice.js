@@ -376,7 +376,7 @@ router.get("/generate-pdf/:invoice_number", async (req, res) => {
     const contentW = pageW - PAGE_MARGIN * 2;
     const panelW = contentW;
 
-    const logoPath = path.join(__dirname, "../public/gaukunjlogo.png");
+    const logoPath = path.join(__dirname, "../public/dairyflowlogo.png");
 
     function drawInvoicePanel(topY) {
       const leftX = PAGE_MARGIN;
@@ -404,8 +404,8 @@ router.get("/generate-pdf/:invoice_number", async (req, res) => {
       const companyY = headerTop;
       pdfDoc.font("Helvetica").fontSize(10).fillColor(TEXT_GRAY)
         .text("+91 9081411182", companyX, companyY, { width: companyW, align: "right" })
-        .text("www.gaukunj.in", companyX, companyY + 14, { width: companyW, align: "right" })
-        .text("gaukunj@gmail.com", companyX, companyY + 28, { width: companyW, align: "right" })
+        .text("www.dairyflow.in", companyX, companyY + 14, { width: companyW, align: "right" })
+        .text("dairyflow@gmail.com", companyX, companyY + 28, { width: companyW, align: "right" })
         .text("Motera Gam, Sabarmati,", companyX, companyY + 42, { width: companyW, align: "right" })
         .text("Ahmedabad-380005", companyX, companyY + 56, { width: companyW, align: "right" });
 
@@ -503,7 +503,7 @@ router.get("/generate-pdf/:invoice_number", async (req, res) => {
       const notesBottomPadding = 20;
       const notesY = topY + PANEL_HEIGHT - notesBottomPadding - 20;
       pdfDoc.font("Helvetica").fontSize(9).fillColor(TEXT_GRAY)
-        .text("Make cheque payable to: GAUKUNJ DAIRY FARM", leftX, notesY, { width: panelW, align: "center" })
+        .text("Make cheque payable to: DAIRY FLOW", leftX, notesY, { width: panelW, align: "center" })
         .text("We kindly request you to obtain your monthly milk payment between the 1st and 7th of each month.", leftX, notesY + 14, { width: panelW, align: "center" });
 
       // ----- golden accent above signature -----
@@ -725,8 +725,8 @@ router.post("/generate-combined-pdf", async (req, res) => {
         .fontSize(10)
         .font("Helvetica")
         .text("+919081411182", infoX, infoY, { align: "right" })
-        .text("www.gaukunj.in", infoX, infoY + lineGap, { align: "right" })
-        .text(" gaukunj@gmail.com", infoX, infoY + lineGap * 2, {
+        .text("www.dairyflow.in", infoX, infoY + lineGap, { align: "right" })
+        .text(" dairyflow@gmail.com", infoX, infoY + lineGap * 2, {
           align: "right",
         })
         .text("Motera Gam, Sabarmati,", infoX, infoY + lineGap * 3, {

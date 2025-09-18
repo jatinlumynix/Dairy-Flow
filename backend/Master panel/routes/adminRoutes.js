@@ -188,7 +188,7 @@ router.post("/forgot-password", (req, res) => {
       // Send SMS via Twilio
       twilioClient.messages
         .create({
-          body: `Your Gaukunj OTP for Forgot Password is ${otp}. Valid for 10 minutes.`,
+          body: `Your Dairy Flow OTP for Forgot Password is ${otp}. Valid for 10 minutes.`,
           from: process.env.TWILIO_PHONE_NUMBER,
           to: formattedPhone,
         })
